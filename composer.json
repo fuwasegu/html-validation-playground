@@ -1,0 +1,34 @@
+{
+    "name": "fuwasegu/html-validation-playground",
+    "type": "project",
+    "require": {
+        "php": "^8.4",
+        "symfony/dom-crawler": "^6.4",
+        "ezyang/htmlpurifier": "^4.18"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Fuwasegu\\HtmlValidationPlayground\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+    "authors": [
+        {
+            "name": "fuwasegu",
+            "email": "contact@fuwasegu.com"
+        }
+    ],
+    "require-dev": {
+        "phpunit/phpunit": "^12.3"
+    },
+    "scripts": {
+        "test": [
+            "./vendor/bin/phpunit tests"
+        ]
+    }
+}
